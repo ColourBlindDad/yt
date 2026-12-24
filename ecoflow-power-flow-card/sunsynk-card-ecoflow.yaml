@@ -1,0 +1,45 @@
+type: custom:sunsynk-power-flow-card
+entities:
+  inverter_voltage_154: sensor.ecoflow_stream_ultra_x_demo_ac_voltage
+  load_frequency_192: sensor.ecoflow_stream_ultra_x_demo_ac_frequency
+  inverter_current_164: sensor.ecoflow_stream_ultra_x_demo_ac_current
+  battery_voltage_183: sensor.ecoflow_stream_ultra_x_demo_battery_voltage
+  battery_soc_184: sensor.ecoflow_stream_ultra_x_demo_battery_soc
+  battery_power_190: sensor.ecoflow_stream_ultra_x_demo_battery_power
+  battery_temp_182: sensor.ecoflow_stream_ultra_x_demo_battery_temp
+  grid_power_169: sensor.ecoflow_stream_ultra_x_demo_ac_grid_connection_power
+  grid_ct_power_172: sensor.ecoflow_stream_ultra_x_demo_ac_grid_connection_power
+  inverter_power_175: sensor.ecoflow_stream_ultra_x_demo_ac_grid_connection_power
+  essential_power: zero
+  aux_load1: binary_sensor.ecoflow_stream_ultra_x_demo_ac_outlet_1
+  aux_load2: binary_sensor.ecoflow_stream_ultra_x_demo_ac_outlet_2
+  pv1_power_186: sensor.ecoflow_stream_ultra_x_demo_pv_1_power
+cardstyle: full
+wide: true
+large_font: true
+panel_mode: true
+inverter:
+  model: sunsynk
+  modern: true
+  autarky: 'no'
+solar:
+  mppts: 1
+  pv1_name: PV 1
+battery:
+  energy: 3840
+  shutdown_soc: 10
+  invert_power: true
+  show_absolute: true
+  show_remaining_energy: true
+grid:
+  invert_grid: true
+  show_daily_buy: false
+  show_daily_sell: false
+  show_nonessential: false
+load:
+  show_aux: true
+  aux_name: EcoFlow Sockets
+  aux_icon: mdi:power-plug
+  aux_loads: 2
+  aux_load1_name: Outlet 1
+  aux_load2_name: Outlet 2
