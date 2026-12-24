@@ -1,0 +1,10 @@
+uart:
+  id: rs485_uart
+  tx_pin: GPIO17
+  rx_pin: GPIO16
+  baud_rate: 9600
+
+modbus:
+  id: rs485_modbus
+  uart_id: rs485_uart
+  flow_control_pin: GPIO4   # MAX485 (DE+RE joined); omit for auto-direction modules
