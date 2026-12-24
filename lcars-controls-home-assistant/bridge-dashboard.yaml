@@ -1,0 +1,37 @@
+views:
+  - title: Bridge
+    type: sections
+    max_columns: 2
+    sections:
+      - type: grid
+        cards:
+          - type: vertical-stack
+            cards:
+              - type: markdown
+                content: "# Main Bridge"
+                uix:
+                  class: header-left
+              - type: entities
+                title: Ship settings
+                entities:
+                  - input_number.lcars_vertical
+                  - input_number.lcars_horizontal
+                  - input_boolean.lcars_texture
+                uix:
+                  class: middle-left
+              - type: markdown
+                content: All systems ready
+                uix:
+                  class: footer-left
+      - type: grid
+        cards:
+          - type: button
+            name: Texture
+            entity: input_boolean.lcars_texture
+            uix:
+              class: button-small
+          - type: button
+            name: Daylight
+            entity: sun.sun
+            uix:
+              class: button-large
